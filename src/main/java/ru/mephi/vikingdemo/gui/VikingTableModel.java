@@ -19,6 +19,16 @@ public class VikingTableModel extends AbstractTableModel {
         fireTableRowsInserted(row, row);
     }
 
+    public void deleteViking(int id) {
+        data.remove(id);
+        fireTableRowsDeleted(id, id);
+    }
+
+    public void editViking(int id, Viking viking) {
+        data.set(id, viking);
+        fireTableRowsUpdated(id, id);
+    }
+
     @Override
     public int getRowCount() {
         return data.size();

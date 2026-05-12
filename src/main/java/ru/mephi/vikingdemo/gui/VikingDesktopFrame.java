@@ -53,4 +53,6 @@ public class VikingDesktopFrame extends JFrame {
     public void addNewViking(Viking viking){
         tableModel.addViking(viking);
     }
+    public void editViking(int id, Viking viking) { tableModel.editViking(id, viking); }
+    public void deleteViking(int id) {tableModel.deleteViking(id);}
 }
